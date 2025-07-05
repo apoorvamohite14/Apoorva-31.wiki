@@ -16,6 +16,6 @@ A Container is a lightweight, Portable, and isolated environment that runs a pri
  "Hypervisor"
 A hypervisor (also called a virtual Machine Monitor or VMM) is a software layer that enables the creation and management of virtual machine (VMs) by allocating physical resources to each VM.
 
-There are 2 types
+
 
 
