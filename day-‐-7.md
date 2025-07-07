@@ -24,7 +24,9 @@ Docker image repositories that are not public. Organizations use them to securel
 and distribute proprietary images (e.g., Amazon ECR, GitHub Container Registry, Harbor).
 
 **📤📥Pushing and Pulling Images**
+
 Push: Upload a local Docker image to a remote registry.
+
 Pull: Download a Docker image from a registry to your local machine
 
 **🏗Multi-Stage Builds**
@@ -35,13 +37,16 @@ size and security.
 **GitHub Actions Basics**
 Workflows: YAML files that define automated processes (CI/CD).
 Jobs: A group of steps that run in the same environment.
+
 Steps: Individual tasks like checking out code, installing dependencies, or running
 tests.
+
 Triggers: Events that initiate workflows, like push , pull_request , or schedule .
 
 
 **Docker Deployment Methods**
 Local Deployment: Running Docker containers on your development machine or onprem servers.
+
 Cloud Deployment: Deploying containers on cloud platforms (AWS, Azure, GCP)
 using services like ECS, AKS, GKE, or AppRunner.
 
@@ -58,7 +63,10 @@ Updates instances in batches without downtime. Gradually replaces old versions w
 new ones, reducing risk while keeping the system available
 
 **☁️Cloud Provisioning Basics**
+
 **EC2 (Elastic Compute Cloud)**: A virtual server in AWS used to run applications.
+
 **Firewall Rules**: Security rules that control inbound/outbound traffic to instances.
+
 **Ports:** Communication endpoints (e.g., port 80 for HTTP, 443 for HTTPS, 22 for SSH)
 that must be open for specific services to work
