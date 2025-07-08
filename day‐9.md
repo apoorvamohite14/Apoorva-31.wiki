@@ -1,7 +1,8 @@
-create new repository
-Dependabot 
+**create new repository**
 
-Create 3 Add files
+**Dependabot** 
+
+**Create 3 Add files**
 1. Docker file
 2.index.html
 3.requirement.txt
